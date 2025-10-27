@@ -1,0 +1,73 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single:wght@100..900&family=Figtree:ital,wght@0,300..900;1,300..900&family=Fjalla+One&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=IBM+Plex+Sans+Arabic:wght@100;200;300;400;500;600;700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Oswald:wght@200..700&family=Rubik+Glitch+Pop&display=swap");
+
+@font-face {
+  font-family: BitcountPropSingle_Cursive;
+  src: url("./assets/fonts/BitcountPropSingle_Cursive-Bold.ttf");
+}
+
+body {
+  background-image: url("./assets/images/2e07b8f800dfe4987f2374d27c8b69a6f0f4999b.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: white;
+  
+}
+
+.main-header{
+    font-family: BitcountPropSingle_Cursive,"Figtree", sans-serif;
+}
+
+.home-img {
+  background-image: 
+    linear-gradient(
+      rgba(0, 0, 0, 0.6),   
+      rgba(0, 0, 0, 0.6)    
+    ),
+    url('./assets/images/41e8bda7a34a0afed94adb44b40d68910d5ddcf0.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+  width: 100%;
+  border-radius: 10px;
+}
+
+.swiper-button-disabled{
+  color: rgba(255,255,255,0.4);
+}
+.swiper-scrollbar-drag{
+  background-color: red;
+  height: 100%;
+}
+
+.breed {
+  background-image: 
+    linear-gradient(
+      rgba(0, 0, 0, 0.5),   
+      rgba(0, 0, 0, 0.5)
+    ),
+    url('./assets/images/747ba988e9e46d6503b1af4251a66afb588478fb.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  height: 50vh;
+  width: 100%;
+  border-radius: 10px;
+
+}
+
+@keyframes fade-scale {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-fade-scale {
+  animation: fade-scale 0.3s ease-out forwards;
+}
