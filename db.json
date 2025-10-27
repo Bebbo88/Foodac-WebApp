@@ -1,0 +1,345 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Classic Burger",
+      "category": "Meal",
+      "price": 120,
+      "oldPrice": 150,
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400",
+      "rating": 4.5,
+      "description": "Juicy beef patty with fresh vegetables and our signature sauce",
+      "spicyLevel": "Medium",
+      "prepTime": "15 min",
+      "pieces": "1 Piece",
+      "popular": true
+    },
+    {
+      "id": 2,
+      "name": "Spicy Chicken Burger",
+      "category": "Chicken",
+      "price": 110,
+      "oldPrice": 130,
+      "image": "https://images.unsplash.com/photo-1598103442097-8b74394b95c6?w=400",
+      "rating": 4.8,
+      "description": "Crispy chicken with spicy sauce and crunchy lettuce",
+      "spicyLevel": "High",
+      "prepTime": "12 min",
+      "pieces": "1 Piece",
+      "popular": true
+    },
+    {
+      "id": 3,
+      "name": "Veggie Delight",
+      "category": "Vegetarian",
+      "price": 95,
+      "oldPrice": 115,
+      "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400",
+      "rating": 4.3,
+      "description": "Fresh vegetables and plant-based protein",
+      "spicyLevel": "Low",
+      "prepTime": "10 min",
+      "pieces": "1 Piece",
+      "popular": false
+    },
+    {
+      "id": 4,
+      "name": "Double Beef Burger",
+      "category": "Double",
+      "price": 180,
+      "oldPrice": 220,
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400",
+      "rating": 4.9,
+      "description": "Double beef patties with cheese and bacon",
+      "spicyLevel": "Medium",
+      "prepTime": "20 min",
+      "pieces": "1 Piece",
+      "popular": true
+    },
+    {
+      "id": 5,
+      "name": "BBQ Chicken Burger",
+      "category": "Chicken",
+      "price": 105,
+      "oldPrice": 125,
+      "image": "https://images.unsplash.com/photo-1550547660-d9450f859349?w=400",
+      "rating": 4.6,
+      "description": "Grilled chicken with BBQ sauce",
+      "spicyLevel": "Low",
+      "prepTime": "14 min",
+      "pieces": "1 Piece",
+      "popular": true
+    },
+    {
+      "id": 6,
+      "name": "Mushroom Veggie Burger",
+      "category": "Vegetarian",
+      "price": 100,
+      "oldPrice": 120,
+      "image": "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?w=400",
+      "rating": 4.4,
+      "description": "Grilled mushrooms with fresh vegetables",
+      "spicyLevel": "None",
+      "prepTime": "10 min",
+      "pieces": "1 Piece",
+      "popular": false
+    },
+    {
+      "id": 7,
+      "name": "Cheese Lover Burger",
+      "category": "Meal",
+      "price": 135,
+      "oldPrice": 160,
+      "image": "https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?w=400",
+      "rating": 4.7,
+      "description": "Beef patty with triple cheese and special sauce",
+      "spicyLevel": "Low",
+      "prepTime": "16 min",
+      "pieces": "1 Piece",
+      "popular": true
+    },
+    {
+      "id": 8,
+      "name": "Spicy Veggie Burger",
+      "category": "Vegetarian",
+      "price": 90,
+      "oldPrice": 110,
+      "image": "https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?w=400",
+      "rating": 4.2,
+      "description": "Vegetables with spicy chipotle sauce",
+      "spicyLevel": "High",
+      "prepTime": "12 min",
+      "pieces": "1 Piece",
+      "popular": false
+    },
+    {
+      "id": 9,
+      "name": "Crispy Chicken Double",
+      "category": "Double",
+      "price": 160,
+      "oldPrice": 190,
+      "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400",
+      "rating": 4.8,
+      "description": "Double crispy chicken with mayo and pickles",
+      "spicyLevel": "Medium",
+      "prepTime": "18 min",
+      "pieces": "2 Pieces",
+      "popular": true
+    },
+    {
+      "id": 10,
+      "name": "Gourmet Burger",
+      "category": "Meal",
+      "price": 200,
+      "oldPrice": 250,
+      "image": "https://images.unsplash.com/photo-1606755962773-d324e5f9b8dc?w=400",
+      "rating": 5,
+      "description": "Premium beef with avocado, bacon, and special sauce",
+      "spicyLevel": "Medium",
+      "prepTime": "25 min",
+      "pieces": "1 Piece",
+      "popular": true
+    },
+    {
+      "id": 11,
+      "name": "Tofu Burger",
+      "category": "Vegetarian",
+      "price": 85,
+      "oldPrice": 100,
+      "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400",
+      "rating": 4,
+      "description": "Marinated tofu with vegetables",
+      "spicyLevel": "Low",
+      "prepTime": "12 min",
+      "pieces": "1 Piece",
+      "popular": false
+    },
+    {
+      "id": 12,
+      "name": "Fish Burger",
+      "category": "Meal",
+      "price": 125,
+      "oldPrice": 150,
+      "image": "https://images.unsplash.com/photo-1568033973696-c64f78a70fc8?w=400",
+      "rating": 4.6,
+      "description": "Fresh fish fillet with tartar sauce",
+      "spicyLevel": "Low",
+      "prepTime": "15 min",
+      "pieces": "1 Piece",
+      "popular": true
+    },
+    {
+      "id": 13,
+      "name": "Triple Meat Burger",
+      "category": "Double",
+      "price": 220,
+      "oldPrice": 280,
+      "image": "https://images.unsplash.com/photo-1553979459-d2229ba7433f?w=400",
+      "rating": 5,
+      "description": "Three beef patties with triple cheese",
+      "spicyLevel": "High",
+      "prepTime": "30 min",
+      "pieces": "1 Piece",
+      "popular": true
+    },
+    {
+      "id": 14,
+      "name": "Bacon King Burger",
+      "category": "Meal",
+      "price": 170,
+      "oldPrice": 210,
+      "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=400",
+      "rating": 4.9,
+      "description": "Beef with crispy bacon and BBQ sauce",
+      "spicyLevel": "Medium",
+      "prepTime": "20 min",
+      "pieces": "1 Piece",
+      "popular": true
+    },
+    {
+      "id": 15,
+      "name": "Zesty Chicken Burger",
+      "category": "Chicken",
+      "price": 115,
+      "oldPrice": 140,
+      "image": "https://images.unsplash.com/photo-1608188079887-43c9de9b6e8a?w=400",
+      "rating": 4.7,
+      "description": "Spicy chicken with jalapeños and special sauce",
+      "spicyLevel": "High",
+      "prepTime": "13 min",
+      "pieces": "1 Piece",
+      "popular": true
+    },
+    {
+      "id": 16,
+      "name": "Garden Fresh Burger",
+      "category": "Vegetarian",
+      "price": 88,
+      "oldPrice": 105,
+      "image": "https://images.unsplash.com/photo-1576662712957-9c1aeff66d31?w=400",
+      "rating": 4.1,
+      "description": "Fresh garden vegetables with hummus",
+      "spicyLevel": "None",
+      "prepTime": "10 min",
+      "pieces": "1 Piece",
+      "popular": false
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Vegetarian",
+      "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400",
+      "count": 5
+    },
+    {
+      "id": 2,
+      "name": "Meal",
+      "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400",
+      "count": 5
+    },
+    {
+      "id": 3,
+      "name": "Chicken",
+      "image": "https://images.unsplash.com/photo-1598103442097-8b74394b95c6?w=400",
+      "count": 2
+    },
+    {
+      "id": 4,
+      "name": "Double",
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400",
+      "count": 3
+    }
+  ],
+  "cart": [
+    {
+      "productId": 1,
+      "userId": "user1",
+      "name": "Classic Burger",
+      "price": 120,
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400",
+      "quantity": 1,
+      "category": "Meal",
+      "id": 2
+    },
+    {
+      "productId": 11,
+      "userId": "user1",
+      "name": "Tofu Burger",
+      "price": 85,
+      "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400",
+      "quantity": 1,
+      "category": "Vegetarian",
+      "id": 3
+    },
+    {
+      "productId": 15,
+      "userId": "user1",
+      "name": "Zesty Chicken Burger",
+      "price": 115,
+      "image": "https://images.unsplash.com/photo-1608188079887-43c9de9b6e8a?w=400",
+      "quantity": 1,
+      "category": "Chicken",
+      "id": 4
+    },
+    {
+      "productId": 8,
+      "userId": "user1",
+      "name": "Spicy Veggie Burger",
+      "price": 90,
+      "image": "https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?w=400",
+      "quantity": 1,
+      "category": "Vegetarian",
+      "id": 5
+    },
+    {
+      "productId": 14,
+      "userId": "user1",
+      "name": "Bacon King Burger",
+      "price": 170,
+      "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=400",
+      "quantity": 1,
+      "category": "Meal",
+      "id": 6
+    }
+  ],
+  "wishlist": [
+    {
+      "productId": 1,
+      "userId": "user1",
+      "name": "Classic Burger",
+      "price": 120,
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400",
+      "category": "Meal",
+      "id": 1
+    },
+    {
+      "productId": 1,
+      "userId": "user1",
+      "name": "Classic Burger",
+      "price": 120,
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400",
+      "category": "Meal",
+      "id": 2
+    },
+    {
+      "productId": 6,
+      "userId": "user1",
+      "name": "Mushroom Veggie Burger",
+      "price": 100,
+      "image": "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?w=400",
+      "category": "Vegetarian",
+      "id": 5
+    },
+    {
+      "productId": 8,
+      "userId": "user1",
+      "name": "Spicy Veggie Burger",
+      "price": 90,
+      "image": "https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?w=400",
+      "category": "Vegetarian",
+      "id": 6
+    }
+  ],
+  "orders": []
+}

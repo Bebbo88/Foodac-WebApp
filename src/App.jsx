@@ -1,5 +1,6 @@
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
-import Layout from "../src/layout/Layout";
+import { AppProvider } from "./context/AppContext";
+import Layout from "./layout/Layout";
 import Home from "./pages/home/Home";
 import Shop from "./pages/shop/Shop";
 import About from "./pages/about/About";
@@ -7,6 +8,7 @@ import ContactUs from "./pages/contactUs/ContactUs";
 import WishList from "./pages/wishList/WishList";
 import Cart from "./pages/cart/Cart";
 import ProductDetails from "./pages/ProductDetails/ProductDetails";
+import CheckOut from "./pages/checkOut/CheckOut";
 
 const router = createBrowserRouter([
   {
@@ -18,15 +20,15 @@ const router = createBrowserRouter([
         element: <Home />,
       },
       {
-        path: "/shop",
+        path: "shop",
         element: <Shop />,
       },
       {
-        path: "/about",
+        path: "about",
         element: <About />,
       },
       {
-        path: "/contact",
+        path: "contact",
         element: <ContactUs />,
       },
       {
@@ -38,8 +40,12 @@ const router = createBrowserRouter([
         element: <Cart />,
       },
       {
-        path: "productdetails",
+        path: "productdetails/:id",
         element: <ProductDetails />,
+      },
+      {
+        path: "checkout",
+        element: <CheckOut />,
       },
     ],
   },
@@ -47,11 +53,11 @@ const router = createBrowserRouter([
 
 function App() {
   return (
-    <>
+    <AppProvider>
       <div className="p-3">
         <RouterProvider router={router} />
       </div>
-    </>
+    </AppProvider>
   );
 }
 

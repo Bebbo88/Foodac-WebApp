@@ -4,9 +4,11 @@ import { Link, NavLink } from "react-router-dom";
 import { FaRegUser } from "react-icons/fa";
 import { useState } from "react";
 import AuthModal from "../AuthModal/AuthModal";
+import { useApp } from "../../context/AppContext";
 
 export default function Navbar() {
   const [showAuth, setShowAuth] = useState(false);
+  const { cartCount, wishlistCount } = useApp();
 
   return (
     <>
@@ -89,7 +91,7 @@ export default function Navbar() {
                 <BsCart3 className="text-white w-6 h-6 cursor-pointer" />
               </div>
               <span className="absolute -top-1 -right-1 bg-red-600 text-white text-xs w-5 h-5 flex items-center justify-center rounded-full">
-                0
+                {cartCount}
               </span>
             </div>
           </Link>
@@ -100,7 +102,7 @@ export default function Navbar() {
                 <FaRegHeart className="text-white w-6 h-6 cursor-pointer" />
               </div>
               <span className="absolute -top-1 -right-1 bg-red-600 text-white text-xs w-5 h-5 flex items-center justify-center rounded-full">
-                0
+                {wishlistCount}
               </span>
             </div>
           </Link>

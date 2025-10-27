@@ -1,10 +1,41 @@
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import BreedCrumbs from "../../components/breadCrumbs/BreadCrumbs";
 import Card from "@/components/cards/Card";
 import { Link } from "react-router-dom";
+import { getAllProducts, getProductsByCategory } from "../../api/products";
 
 export default function Shop() {
   const [selectedCategory, setSelectedCategory] = useState("Vegetarian");
+  const [products, setProducts] = useState([]);
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    const fetchProducts = async () => {
+      setLoading(true);
+      try {
+        const data = await getAllProducts();
+        setProducts(data);
+      } catch (error) {
+        console.error("Error fetching products:", error);
+      }
+      setLoading(false);
+    };
+    fetchProducts();
+  }, []);
+
+  useEffect(() => {
+    const fetchCategoryProducts = async () => {
+      setLoading(true);
+      try {
+        const data = await getProductsByCategory(selectedCategory);
+        setProducts(data);
+      } catch (error) {
+        console.error("Error fetching products:", error);
+      }
+      setLoading(false);
+    };
+    fetchCategoryProducts();
+  }, [selectedCategory]);
   const categories = [
     {
       id: 1,
@@ -72,15 +103,22 @@ export default function Shop() {
         ))}
       </div>
       <div className="flex justify-center items-center">
-        <div className="grid grid-cols-1 sm:grid-cols-2  md:gap-8  sm:gap-8 md:grid-cols-3 lg:grid-cols-4 gap-8  w-full px-4 my-10">
-          {[...Array(16)].map((_, index) => (
-            <div key={index}>
-              <Link to={"/productdetails"}>
-                <Card />
-              </Link>
-            </div>
-          ))}
-        </div>
+        {loading ? (
+          <div className="text-center py-20">
+            <div className="inline-block animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-red-500"></div>
+            <p className="text-gray-400 mt-4">Loading products...</p>
+          </div>
+        ) : (
+          <div className="grid grid-cols-1 sm:grid-cols-2  md:gap-8  sm:gap-8 md:grid-cols-3 lg:grid-cols-4 gap-8  w-full px-4 my-10">
+            {products.map((product) => (
+              <div key={product.id}>
+                <Link to={`/productdetails/${product.id}`}>
+                  <Card product={product} />
+                </Link>
+              </div>
+            ))}
+          </div>
+        )}
       </div>
     </>
   );

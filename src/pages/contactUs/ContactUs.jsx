@@ -22,7 +22,14 @@ export default function ContactUs() {
   const handleSubmit = (e) => {
     e.preventDefault();
     console.log("Form submitted:", formData);
-    alert("Message sent successfully!");
+    alert("Message sent successfully! We'll get back to you soon.");
+    // Reset form
+    setFormData({
+      name: "",
+      phone: "",
+      subject: "",
+      message: "",
+    });
   };
   return (
     <>

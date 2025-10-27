@@ -9,7 +9,7 @@ export default function Home() {
         <div className=" absolute top-80">
           {" "}
           <h1 className="text-8xl main-header">
-            Crafting your Exceptional Dining Reservations
+            Crafting your Exceptional Dining Reservations
           </h1>
           <h3 className="w-lg center m-auto">
             Reservation is a steh3 into a world of gastronomic wonder. Reserve
@@ -17,10 +17,18 @@ export default function Home() {
           </h3>
         </div>
       </section>
-      <CardsSwiper title={"Most Recent"} />
-      <CardsSwiper title={"Top Rated"} />
-      <CardsSwiper title={"Most Selling"} />
-      <CardsSwiper title={"Additional Plates"} />
+      <CardsSwiper title={"Most Recent"} category={null} swiperId="recent" />
+      <CardsSwiper title={"Top Rated"} category={"popular"} swiperId="rated" />
+      <CardsSwiper
+        title={"Vegetarian Specials"}
+        category={"Vegetarian"}
+        swiperId="vegetarian"
+      />
+      <CardsSwiper
+        title={"Chicken Favorites"}
+        category={"Chicken"}
+        swiperId="chicken"
+      />
     </>
   );
 }
